@@ -1,0 +1,11 @@
+numpy 
+pandas
+Flask
+ipykernel
+matplotlib
+seaborn
+scikit-learn
+streamlit
+-e .
+fastapi
+pydentic
